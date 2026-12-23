@@ -3,10 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Game Review</title>
+  <title>Game Review Video Maker</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="game-review.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <h1>Game Review</h1>
-  <p>Coming soon.</p>
+  <header class="header">
+    <a href="../index.html" class="logo">mirko.dev</a>
+
+    <nav class="navbar">
+      <a href="../index.html">About</a>
+      <a href="../projects.html">Projects</a>
+    </nav>
+  </header>
+
+  <main class="review-page">
+    <section class="review-card" aria-labelledby="review-title">
+      <h1 id="review-title">Game Review Video Maker</h1>
+      <p class="review-intro">Choose a gameplay clip to preview it before creating a review.</p>
+
+      <div class="upload-field">
+        <label for="video-file">Gameplay video</label>
+        <input id="video-file" name="video-file" type="file" accept="video/*" aria-describedby="upload-guidance upload-error">
+        <p id="upload-guidance" class="upload-guidance">Maximum file size: 100 MB. Maximum clip length: 60 seconds.</p>
+      </div>
+
+      <p id="upload-error" class="upload-error" role="alert" hidden></p>
+
+      <div id="preview-container" class="preview-container" hidden>
+        <h2>Preview</h2>
+        <video id="video-preview" controls preload="metadata"></video>
+      </div>
+
+      <button class="create-review-button" type="button">Create review</button>
+    </section>
+  </main>
 </body>
 </html>
