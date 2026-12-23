@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="game-review.css">
   <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
+  <script src="vendor/ffmpeg/ffmpeg.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -38,7 +39,18 @@
         <video id="video-preview" controls preload="metadata"></video>
       </div>
 
-      <button class="create-review-button" type="button">Create review</button>
+      <div id="processing-status" class="processing-status" role="status" aria-live="polite" hidden>
+        <p id="status-message"></p>
+        <progress id="processing-progress" max="100" value="0" aria-label="Video creation progress"></progress>
+      </div>
+
+      <button id="create-review-button" class="create-review-button" type="button" disabled>Create review</button>
+
+      <div id="result-container" class="result-container" hidden>
+        <h2>Your review video</h2>
+        <video id="result-preview" controls preload="metadata"></video>
+        <a id="download-link" class="download-button" download="game-review.mp4">Download video</a>
+      </div>
     </section>
   </main>
 </body>

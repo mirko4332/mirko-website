@@ -73,6 +73,51 @@
   background: #005999;
 }
 
+.create-review-button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.processing-status {
+  margin-top: 20px;
+}
+
+.processing-status progress {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.result-container {
+  margin-top: 24px;
+}
+
+.result-container h2 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.result-container video {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  background: #111;
+}
+
+.download-button {
+  margin-top: 16px;
+  text-decoration: none;
+  background-color: #0077cc;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.download-button:hover {
+  background-color: #005999;
+}
+
 @media (max-width: 520px) {
   .review-page {
     padding: 20px 12px;
